@@ -10,182 +10,182 @@
     "hours": [
       {
         "hour": 0,
-        "price": 583.1,
-        "lower": 540.1,
-        "upper": 626.1,
+        "price": 591.3,
+        "lower": 445.9,
+        "upper": 721.0,
         "risk": "🟡中价"
       },
       {
         "hour": 1,
-        "price": 595.3,
-        "lower": 512.1,
-        "upper": 678.5,
+        "price": 592.8,
+        "lower": 489.8,
+        "upper": 697.4,
         "risk": "🟡中价"
       },
       {
         "hour": 2,
-        "price": 557.1,
-        "lower": 482.2,
-        "upper": 632.0,
+        "price": 566.3,
+        "lower": 471.8,
+        "upper": 648.0,
         "risk": "🟡中价"
       },
       {
         "hour": 3,
-        "price": 501.7,
-        "lower": 437.7,
-        "upper": 565.7,
+        "price": 509.5,
+        "lower": 439.7,
+        "upper": 570.8,
         "risk": "🟡中价"
       },
       {
         "hour": 4,
-        "price": 484.7,
-        "lower": 437.5,
-        "upper": 532.0,
+        "price": 491.8,
+        "lower": 428.0,
+        "upper": 558.6,
         "risk": "🟡中价"
       },
       {
         "hour": 5,
-        "price": 454.6,
-        "lower": 381.5,
-        "upper": 527.7,
+        "price": 460.2,
+        "lower": 413.8,
+        "upper": 515.8,
         "risk": "🟡中价"
       },
       {
         "hour": 6,
-        "price": 495.7,
-        "lower": 405.4,
-        "upper": 586.0,
+        "price": 493.6,
+        "lower": 413.5,
+        "upper": 579.7,
         "risk": "🟡中价"
       },
       {
         "hour": 7,
-        "price": 550.4,
-        "lower": 514.4,
-        "upper": 586.5,
+        "price": 554.2,
+        "lower": 445.6,
+        "upper": 626.7,
         "risk": "🟡中价"
       },
       {
         "hour": 8,
-        "price": 637.5,
-        "lower": 584.5,
-        "upper": 690.4,
+        "price": 643.4,
+        "lower": 472.8,
+        "upper": 704.7,
         "risk": "🔴高价"
       },
       {
         "hour": 9,
-        "price": 660.3,
-        "lower": 613.9,
-        "upper": 706.7,
-        "risk": "🔴高价"
-      },
-      {
-        "hour": 10,
-        "price": 568.4,
-        "lower": 523.4,
-        "upper": 613.3,
-        "risk": "⚡负价风险"
-      },
-      {
-        "hour": 11,
-        "price": 485.9,
-        "lower": 421.1,
-        "upper": 550.7,
-        "risk": "⚡负价风险"
-      },
-      {
-        "hour": 12,
-        "price": 451.7,
-        "lower": 390.1,
-        "upper": 513.3,
-        "risk": "⚡负价风险"
-      },
-      {
-        "hour": 13,
-        "price": 479.3,
-        "lower": 408.8,
-        "upper": 549.7,
-        "risk": "⚡负价风险"
-      },
-      {
-        "hour": 14,
-        "price": 485.6,
-        "lower": 445.4,
-        "upper": 525.9,
-        "risk": "⚡负价风险"
-      },
-      {
-        "hour": 15,
-        "price": 508.6,
-        "lower": 459.1,
-        "upper": 558.0,
-        "risk": "⚡负价风险"
-      },
-      {
-        "hour": 16,
-        "price": 577.8,
-        "lower": 543.7,
-        "upper": 612.0,
-        "risk": "🟡中价"
-      },
-      {
-        "hour": 17,
-        "price": 717.8,
-        "lower": 673.4,
-        "upper": 762.1,
-        "risk": "🔴高价"
-      },
-      {
-        "hour": 18,
-        "price": 730.0,
-        "lower": 697.5,
-        "upper": 762.4,
-        "risk": "🔴高价"
-      },
-      {
-        "hour": 19,
-        "price": 754.3,
-        "lower": 720.1,
-        "upper": 788.4,
-        "risk": "🔴高价"
-      },
-      {
-        "hour": 20,
-        "price": 695.2,
-        "lower": 631.8,
-        "upper": 758.7,
-        "risk": "🔴高价"
-      },
-      {
-        "hour": 21,
-        "price": 668.9,
-        "lower": 637.1,
+        "price": 649.9,
+        "lower": 506.6,
         "upper": 700.7,
         "risk": "🔴高价"
       },
       {
+        "hour": 10,
+        "price": 564.4,
+        "lower": 447.3,
+        "upper": 653.7,
+        "risk": "⚡负价风险"
+      },
+      {
+        "hour": 11,
+        "price": 478.4,
+        "lower": 396.7,
+        "upper": 585.6,
+        "risk": "⚡负价风险"
+      },
+      {
+        "hour": 12,
+        "price": 438.4,
+        "lower": 377.0,
+        "upper": 546.6,
+        "risk": "⚡负价风险"
+      },
+      {
+        "hour": 13,
+        "price": 470.5,
+        "lower": 382.8,
+        "upper": 568.5,
+        "risk": "⚡负价风险"
+      },
+      {
+        "hour": 14,
+        "price": 479.1,
+        "lower": 408.5,
+        "upper": 556.8,
+        "risk": "⚡负价风险"
+      },
+      {
+        "hour": 15,
+        "price": 500.1,
+        "lower": 422.2,
+        "upper": 579.6,
+        "risk": "⚡负价风险"
+      },
+      {
+        "hour": 16,
+        "price": 575.1,
+        "lower": 466.5,
+        "upper": 692.8,
+        "risk": "🟡中价"
+      },
+      {
+        "hour": 17,
+        "price": 714.6,
+        "lower": 549.6,
+        "upper": 833.9,
+        "risk": "🔴高价"
+      },
+      {
+        "hour": 18,
+        "price": 728.3,
+        "lower": 558.8,
+        "upper": 872.3,
+        "risk": "🔴高价"
+      },
+      {
+        "hour": 19,
+        "price": 751.3,
+        "lower": 554.9,
+        "upper": 910.0,
+        "risk": "🔴高价"
+      },
+      {
+        "hour": 20,
+        "price": 698.0,
+        "lower": 547.4,
+        "upper": 800.9,
+        "risk": "🔴高价"
+      },
+      {
+        "hour": 21,
+        "price": 661.0,
+        "lower": 541.8,
+        "upper": 733.8,
+        "risk": "🔴高价"
+      },
+      {
         "hour": 22,
-        "price": 630.7,
-        "lower": 594.7,
-        "upper": 666.8,
+        "price": 630.1,
+        "lower": 532.0,
+        "upper": 690.9,
         "risk": "🔴高价"
       },
       {
         "hour": 23,
-        "price": 569.7,
-        "lower": 541.5,
-        "upper": 598.0,
+        "price": 578.6,
+        "lower": 467.5,
+        "upper": 671.8,
         "risk": "🟡中价"
       }
     ],
     "metrics": {
-      "avg": 576.8,
+      "avg": 575.9,
       "pk_h": 19,
-      "pk_v": 754.3,
+      "pk_v": 751.3,
       "vl_h": 12,
-      "vl_v": 451.7,
-      "spread": 302.6,
-      "ratio": 1.67,
-      "sigma": 92.0,
+      "vl_v": 438.4,
+      "spread": 312.9,
+      "ratio": 1.71,
+      "sigma": 92.3,
       "vol": 16.0,
       "low_win": "11:00-14:00",
       "curve": "剧烈波动",
@@ -510,26 +510,26 @@
         "peak_error": 535.47,
         "valley_error": 5.25,
         "status": "退化",
-        "rmae": 1.121,
-        "smape": 32.46,
-        "coverage": 0.25
+        "rmae": 1.138,
+        "smape": 32.98,
+        "coverage": 0.3333
       },
       {
         "date": "2026-12-08",
-        "mae": 66.33,
-        "mape": 11.1,
-        "peak_error": 152.2,
-        "valley_error": 1.44,
-        "status": "注意",
-        "rmae": 0.695,
-        "smape": 12.21,
-        "coverage": 0.5
+        "mae": 70.63,
+        "mape": 11.68,
+        "peak_error": 162.43,
+        "valley_error": 1.09,
+        "status": "退化",
+        "rmae": 0.74,
+        "smape": 12.93,
+        "coverage": 0.6667
       }
     ],
     "summary": {
-      "avg_mae_30": 76.1,
-      "avg_mae_7": 87.2,
-      "avg_rmae_7": 0.902,
+      "avg_mae_30": 75.8,
+      "avg_mae_7": 87.9,
+      "avg_rmae_7": 0.909,
       "best_day": "2026-11-20",
       "best_mae": 10.16,
       "worst_day": "2026-11-30",
@@ -539,14 +539,14 @@
   },
   "model": {
     "version": "v3.1_retrained_tuned",
-    "trained_at": "2026-12-07T18:00:35.221915",
+    "trained_at": "2026-12-07T18:00:31.494786",
     "best_scheme": "集成模型（XGBoost + LightGBM）",
     "feature_count": 36,
     "train_period": "2025-01-08 ~ 2026-12-04",
     "test_metrics": {
-      "mae": 40.23,
-      "rmse": 64.25,
-      "mape": 7.12
+      "mae": 39.66,
+      "rmse": 64.8,
+      "mape": 6.97
     },
     "top_features": [
       {
@@ -555,11 +555,11 @@
       },
       {
         "name": "price_lag24",
-        "weight": 0.1266
+        "weight": 0.1284
       },
       {
         "name": "hour_cos",
-        "weight": 0.0432
+        "weight": 0.0419
       },
       {
         "name": "hour",
@@ -567,27 +567,27 @@
       },
       {
         "name": "日前B类负荷",
-        "weight": 0.0352
+        "weight": 0.0346
       },
       {
         "name": "hour_sin",
-        "weight": 0.0343
+        "weight": 0.0331
       },
       {
         "name": "renew_ratio",
-        "weight": 0.0285
-      },
-      {
-        "name": "price_roll24_mean",
-        "weight": 0.0252
+        "weight": 0.0281
       },
       {
         "name": "load_roll24_mean",
-        "weight": 0.0239
+        "weight": 0.0251
       },
       {
-        "name": "day_of_year",
-        "weight": 0.0229
+        "name": "price_roll24_mean",
+        "weight": 0.0233
+      },
+      {
+        "name": "price_roll24_std",
+        "weight": 0.0233
       }
     ]
   },
