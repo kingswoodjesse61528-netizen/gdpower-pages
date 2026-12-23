@@ -1,193 +1,193 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T11:12:01",
+    "generated_at": "2026-12-23T11:11:36",
     "machine": "mini",
-    "data_date": "2026-12-22",
-    "pred_date": "2026-12-23"
+    "data_date": "2026-12-23",
+    "pred_date": "2026-12-24"
   },
   "prediction": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "hours": [
       {
         "hour": 0,
-        "price": 546.6,
-        "lower": 516.1,
-        "upper": 577.1,
+        "price": 537.7,
+        "lower": 497.2,
+        "upper": 578.2,
         "risk": "🟡中价"
       },
       {
         "hour": 1,
-        "price": 566.4,
-        "lower": 531.7,
-        "upper": 601.2,
+        "price": 568.2,
+        "lower": 533.6,
+        "upper": 602.7,
         "risk": "🟡中价"
       },
       {
         "hour": 2,
-        "price": 506.3,
-        "lower": 457.2,
-        "upper": 555.4,
+        "price": 517.9,
+        "lower": 489.3,
+        "upper": 546.4,
         "risk": "🟡中价"
       },
       {
         "hour": 3,
-        "price": 460.6,
-        "lower": 424.5,
-        "upper": 496.7,
+        "price": 454.9,
+        "lower": 422.0,
+        "upper": 487.7,
         "risk": "🟡中价"
       },
       {
         "hour": 4,
-        "price": 441.9,
-        "lower": 409.0,
-        "upper": 474.9,
+        "price": 432.7,
+        "lower": 407.3,
+        "upper": 458.0,
         "risk": "🟡中价"
       },
       {
         "hour": 5,
-        "price": 447.2,
-        "lower": 412.9,
-        "upper": 481.5,
+        "price": 422.3,
+        "lower": 389.2,
+        "upper": 455.4,
         "risk": "🟡中价"
       },
       {
         "hour": 6,
-        "price": 455.3,
-        "lower": 430.0,
-        "upper": 480.5,
+        "price": 434.9,
+        "lower": 407.9,
+        "upper": 462.0,
         "risk": "🟡中价"
       },
       {
         "hour": 7,
-        "price": 484.6,
-        "lower": 449.0,
-        "upper": 520.3,
+        "price": 487.6,
+        "lower": 433.1,
+        "upper": 542.2,
         "risk": "🟡中价"
       },
       {
         "hour": 8,
-        "price": 601.4,
-        "lower": 563.5,
-        "upper": 639.3,
+        "price": 681.5,
+        "lower": 622.2,
+        "upper": 740.7,
         "risk": "🔴高价"
       },
       {
         "hour": 9,
-        "price": 618.5,
-        "lower": 576.6,
-        "upper": 660.5,
+        "price": 703.4,
+        "lower": 637.4,
+        "upper": 769.5,
         "risk": "🔴高价"
       },
       {
         "hour": 10,
-        "price": 492.9,
-        "lower": 459.9,
-        "upper": 525.8,
+        "price": 599.4,
+        "lower": 550.6,
+        "upper": 648.1,
         "risk": "⚡负价风险"
       },
       {
         "hour": 11,
-        "price": 446.5,
-        "lower": 419.8,
-        "upper": 473.1,
+        "price": 510.0,
+        "lower": 464.6,
+        "upper": 555.3,
         "risk": "⚡负价风险"
       },
       {
         "hour": 12,
-        "price": 385.6,
-        "lower": 352.8,
-        "upper": 418.4,
+        "price": 438.8,
+        "lower": 371.2,
+        "upper": 506.5,
         "risk": "⚡负价风险"
       },
       {
         "hour": 13,
-        "price": 413.2,
-        "lower": 386.4,
-        "upper": 439.9,
+        "price": 452.1,
+        "lower": 408.2,
+        "upper": 495.9,
         "risk": "⚡负价风险"
       },
       {
         "hour": 14,
-        "price": 414.5,
-        "lower": 380.1,
-        "upper": 448.9,
+        "price": 446.2,
+        "lower": 412.0,
+        "upper": 480.3,
         "risk": "⚡负价风险"
       },
       {
         "hour": 15,
-        "price": 441.8,
-        "lower": 406.3,
-        "upper": 477.4,
+        "price": 466.4,
+        "lower": 418.4,
+        "upper": 514.5,
         "risk": "⚡负价风险"
       },
       {
         "hour": 16,
-        "price": 501.2,
-        "lower": 442.3,
-        "upper": 560.2,
+        "price": 563.1,
+        "lower": 531.0,
+        "upper": 595.1,
         "risk": "🟡中价"
       },
       {
         "hour": 17,
-        "price": 656.4,
-        "lower": 567.9,
-        "upper": 745.0,
+        "price": 706.9,
+        "lower": 659.1,
+        "upper": 754.7,
         "risk": "🔴高价"
       },
       {
         "hour": 18,
-        "price": 720.0,
-        "lower": 683.7,
-        "upper": 756.2,
+        "price": 790.4,
+        "lower": 683.8,
+        "upper": 896.9,
         "risk": "🔴高价"
       },
       {
         "hour": 19,
-        "price": 822.1,
-        "lower": 757.9,
-        "upper": 886.4,
+        "price": 819.6,
+        "lower": 762.6,
+        "upper": 876.6,
         "risk": "🔴高价"
       },
       {
         "hour": 20,
-        "price": 780.2,
-        "lower": 721.1,
-        "upper": 839.2,
+        "price": 775.3,
+        "lower": 718.3,
+        "upper": 832.2,
         "risk": "🔴高价"
       },
       {
         "hour": 21,
-        "price": 771.5,
-        "lower": 703.1,
-        "upper": 839.8,
+        "price": 776.2,
+        "lower": 743.1,
+        "upper": 809.2,
         "risk": "🔴高价"
       },
       {
         "hour": 22,
-        "price": 697.8,
-        "lower": 614.6,
-        "upper": 780.9,
+        "price": 732.3,
+        "lower": 621.8,
+        "upper": 842.9,
         "risk": "🔴高价"
       },
       {
         "hour": 23,
-        "price": 566.1,
-        "lower": 506.6,
-        "upper": 625.7,
+        "price": 579.2,
+        "lower": 495.5,
+        "upper": 662.9,
         "risk": "🟡中价"
       }
     ],
     "metrics": {
-      "avg": 551.6,
+      "avg": 579.0,
       "pk_h": 19,
-      "pk_v": 822.1,
-      "vl_h": 12,
-      "vl_v": 385.6,
-      "spread": 436.5,
-      "ratio": 2.13,
-      "sigma": 129.1,
-      "vol": 23.4,
-      "low_win": "12:00-14:00",
+      "pk_v": 819.6,
+      "vl_h": 5,
+      "vl_v": 422.3,
+      "spread": 397.3,
+      "ratio": 1.94,
+      "sigma": 134.1,
+      "vol": 23.2,
+      "low_win": "03:00-06:00",
       "curve": "剧烈波动",
       "arb": "套利空间可观",
       "focus": "19:00晚峰高点"
@@ -195,17 +195,6 @@
   },
   "accuracy": {
     "records": [
-      {
-        "date": "2026-11-23",
-        "mae": 109.79,
-        "mape": 19.59,
-        "peak_error": 349.29,
-        "valley_error": 4.53,
-        "status": "退化",
-        "rmae": 1.35,
-        "smape": 23.16,
-        "coverage": 0.4167
-      },
       {
         "date": "2026-11-24",
         "mae": 41.43,
@@ -524,12 +513,23 @@
         "rmae": 1.01,
         "smape": 25.38,
         "coverage": 0.0833
+      },
+      {
+        "date": "2026-12-23",
+        "mae": 81.99,
+        "mape": 11.77,
+        "peak_error": 263.74,
+        "valley_error": 0.56,
+        "status": "退化",
+        "rmae": 1.351,
+        "smape": 12.84,
+        "coverage": 0.4583
       }
     ],
     "summary": {
-      "avg_mae_30": 86.4,
-      "avg_mae_7": 81.2,
-      "avg_rmae_7": 0.941,
+      "avg_mae_30": 85.5,
+      "avg_mae_7": 78.2,
+      "avg_rmae_7": 0.969,
       "best_day": "2026-12-12",
       "best_mae": 19.78,
       "worst_day": "2026-11-30",
@@ -539,89 +539,59 @@
   },
   "model": {
     "version": "v3.1_retrained_tuned",
-    "trained_at": "2026-12-19T18:29:09.778170",
+    "trained_at": "2026-12-22T18:06:16.875829",
     "best_scheme": "集成模型（XGBoost + LightGBM）",
     "feature_count": 36,
-    "train_period": "2025-01-08 ~ 2026-12-16",
+    "train_period": "2025-01-08 ~ 2026-12-19",
     "test_metrics": {
-      "mae": 31.19,
-      "rmse": 47.22,
-      "mape": 5.54
+      "mae": 39.85,
+      "rmse": 56.63,
+      "mape": 9.91
     },
     "top_features": [
       {
         "name": "price_lag1",
-        "weight": 0.2941
+        "weight": 0.2912
       },
       {
         "name": "price_lag24",
-        "weight": 0.1288
+        "weight": 0.1279
       },
       {
         "name": "hour_cos",
-        "weight": 0.0438
+        "weight": 0.043
       },
       {
         "name": "hour",
-        "weight": 0.0407
-      },
-      {
-        "name": "日前B类负荷",
-        "weight": 0.0345
+        "weight": 0.0416
       },
       {
         "name": "hour_sin",
+        "weight": 0.0352
+      },
+      {
+        "name": "日前B类负荷",
         "weight": 0.0342
       },
       {
+        "name": "price_roll24_mean",
+        "weight": 0.0265
+      },
+      {
         "name": "renew_ratio",
-        "weight": 0.028
+        "weight": 0.0262
       },
       {
         "name": "load_roll24_mean",
-        "weight": 0.0249
+        "weight": 0.0248
       },
       {
-        "name": "price_roll24_std",
-        "weight": 0.0241
-      },
-      {
-        "name": "price_lag168",
-        "weight": 0.0239
+        "name": "日前地方电负荷",
+        "weight": 0.0236
       }
     ]
   },
   "history": [
-    {
-      "date": "2026-12-17",
-      "avg": 478.4,
-      "prices": [
-        476.2,
-        458.3,
-        409.1,
-        362.5,
-        359.1,
-        361.5,
-        388.7,
-        415.7,
-        457.2,
-        568.9,
-        508.4,
-        446.9,
-        404.2,
-        421.1,
-        412.9,
-        428.8,
-        470.9,
-        542.5,
-        639.7,
-        669.7,
-        628.2,
-        621.7,
-        567.0,
-        462.1
-      ]
-    },
     {
       "date": "2026-12-18",
       "avg": 492.3,
@@ -801,145 +771,39 @@
         697.8,
         566.1
       ]
+    },
+    {
+      "date": "2026-12-24",
+      "avg": 579.0,
+      "prices": [
+        537.7,
+        568.2,
+        517.9,
+        454.9,
+        432.7,
+        422.3,
+        434.9,
+        487.6,
+        681.5,
+        703.4,
+        599.4,
+        510.0,
+        438.8,
+        452.1,
+        446.2,
+        466.4,
+        563.1,
+        706.9,
+        790.4,
+        819.6,
+        775.3,
+        776.2,
+        732.3,
+        579.2
+      ]
     }
   ],
   "compare": [
-    {
-      "date": "2026-12-16",
-      "hours": [
-        {
-          "hour": 0,
-          "pred": 448.6,
-          "actual": 494.0
-        },
-        {
-          "hour": 1,
-          "pred": 357.8,
-          "actual": 458.5
-        },
-        {
-          "hour": 2,
-          "pred": 335.9,
-          "actual": 413.8
-        },
-        {
-          "hour": 3,
-          "pred": 332.1,
-          "actual": 399.0
-        },
-        {
-          "hour": 4,
-          "pred": 326.7,
-          "actual": 398.0
-        },
-        {
-          "hour": 5,
-          "pred": 325.8,
-          "actual": 397.1
-        },
-        {
-          "hour": 6,
-          "pred": 339.9,
-          "actual": 409.3
-        },
-        {
-          "hour": 7,
-          "pred": 405.6,
-          "actual": 436.2
-        },
-        {
-          "hour": 8,
-          "pred": 429.5,
-          "actual": 588.7
-        },
-        {
-          "hour": 9,
-          "pred": 419.7,
-          "actual": 647.0
-        },
-        {
-          "hour": 10,
-          "pred": 359.8,
-          "actual": 489.4
-        },
-        {
-          "hour": 11,
-          "pred": 320.0,
-          "actual": 449.2
-        },
-        {
-          "hour": 12,
-          "pred": 240.7,
-          "actual": 407.1
-        },
-        {
-          "hour": 13,
-          "pred": 235.9,
-          "actual": 427.8
-        },
-        {
-          "hour": 14,
-          "pred": 258.8,
-          "actual": 416.5
-        },
-        {
-          "hour": 15,
-          "pred": 318.5,
-          "actual": 422.8
-        },
-        {
-          "hour": 16,
-          "pred": 400.1,
-          "actual": 522.4
-        },
-        {
-          "hour": 17,
-          "pred": 467.2,
-          "actual": 641.4
-        },
-        {
-          "hour": 18,
-          "pred": 563.5,
-          "actual": 699.4
-        },
-        {
-          "hour": 19,
-          "pred": 637.2,
-          "actual": 685.5
-        },
-        {
-          "hour": 20,
-          "pred": 596.3,
-          "actual": 661.5
-        },
-        {
-          "hour": 21,
-          "pred": 556.1,
-          "actual": 629.9
-        },
-        {
-          "hour": 22,
-          "pred": 514.0,
-          "actual": 564.5
-        },
-        {
-          "hour": 23,
-          "pred": 413.3,
-          "actual": 417.7
-        }
-      ],
-      "metrics": {
-        "mae": 103.1,
-        "mape": 20.9,
-        "mxh": 9,
-        "mxd": 227.3,
-        "pred_avg": 400.1,
-        "act_avg": 503.2,
-        "bias": -103.1,
-        "grade": "偏差大",
-        "direction": "整体低估 103.1"
-      }
-    },
     {
       "date": "2026-12-17",
       "hours": [
@@ -1754,6 +1618,142 @@
         "bias": -122.3,
         "grade": "偏差大",
         "direction": "整体低估 122.3"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "hours": [
+        {
+          "hour": 0,
+          "pred": 546.6,
+          "actual": 647.4
+        },
+        {
+          "hour": 1,
+          "pred": 566.4,
+          "actual": 588.8
+        },
+        {
+          "hour": 2,
+          "pred": 506.3,
+          "actual": 496.4
+        },
+        {
+          "hour": 3,
+          "pred": 460.6,
+          "actual": 462.1
+        },
+        {
+          "hour": 4,
+          "pred": 441.9,
+          "actual": 442.5
+        },
+        {
+          "hour": 5,
+          "pred": 447.2,
+          "actual": 421.3
+        },
+        {
+          "hour": 6,
+          "pred": 455.3,
+          "actual": 462.4
+        },
+        {
+          "hour": 7,
+          "pred": 484.6,
+          "actual": 656.6
+        },
+        {
+          "hour": 8,
+          "pred": 601.4,
+          "actual": 865.1
+        },
+        {
+          "hour": 9,
+          "pred": 618.5,
+          "actual": 831.1
+        },
+        {
+          "hour": 10,
+          "pred": 492.9,
+          "actual": 604.9
+        },
+        {
+          "hour": 11,
+          "pred": 446.5,
+          "actual": 469.3
+        },
+        {
+          "hour": 12,
+          "pred": 385.6,
+          "actual": 437.0
+        },
+        {
+          "hour": 13,
+          "pred": 413.2,
+          "actual": 446.6
+        },
+        {
+          "hour": 14,
+          "pred": 414.5,
+          "actual": 436.2
+        },
+        {
+          "hour": 15,
+          "pred": 441.8,
+          "actual": 465.0
+        },
+        {
+          "hour": 16,
+          "pred": 501.2,
+          "actual": 660.5
+        },
+        {
+          "hour": 17,
+          "pred": 656.4,
+          "actual": 886.2
+        },
+        {
+          "hour": 18,
+          "pred": 720.0,
+          "actual": 901.1
+        },
+        {
+          "hour": 19,
+          "pred": 822.1,
+          "actual": 862.1
+        },
+        {
+          "hour": 20,
+          "pred": 780.2,
+          "actual": 870.1
+        },
+        {
+          "hour": 21,
+          "pred": 771.5,
+          "actual": 842.9
+        },
+        {
+          "hour": 22,
+          "pred": 697.8,
+          "actual": 706.1
+        },
+        {
+          "hour": 23,
+          "pred": 566.1,
+          "actual": 459.0
+        }
+      ],
+      "metrics": {
+        "mae": 82.0,
+        "mape": 11.8,
+        "mxh": 8,
+        "mxd": 263.7,
+        "pred_avg": 551.6,
+        "act_avg": 621.7,
+        "bias": -70.1,
+        "grade": "一般",
+        "direction": "整体低估 70.1"
       }
     }
   ]
