@@ -197,47 +197,47 @@
     "records": [
       {
         "date": "2026-11-27",
-        "mae": 115.44,
-        "mape": 17.69,
-        "peak_error": 221.78,
-        "valley_error": 18.09,
+        "mae": 116.19,
+        "mape": 17.86,
+        "peak_error": 225.38,
+        "valley_error": 19.29,
         "status": "退化",
-        "rmae": 1.532,
-        "smape": 19.96,
-        "coverage": 0.4583
+        "rmae": 1.542,
+        "smape": 20.17,
+        "coverage": 0.2083
       },
       {
         "date": "2026-11-28",
-        "mae": 176.25,
-        "mape": 25.99,
-        "peak_error": 500.32,
-        "valley_error": 8.97,
+        "mae": 179.54,
+        "mape": 26.76,
+        "peak_error": 504.32,
+        "valley_error": 0.07,
         "status": "退化",
-        "rmae": 1.802,
-        "smape": 54.83,
-        "coverage": 0.5417
+        "rmae": 1.836,
+        "smape": 55.31,
+        "coverage": 0.125
       },
       {
         "date": "2026-11-29",
-        "mae": 106.15,
-        "mape": 15.13,
-        "peak_error": 362.57,
-        "valley_error": 0.2,
+        "mae": 106.1,
+        "mape": 14.95,
+        "peak_error": 362.47,
+        "valley_error": 2.43,
         "status": "退化",
-        "rmae": 0.869,
-        "smape": 65.36,
-        "coverage": 0.4167
+        "rmae": 0.868,
+        "smape": 65.28,
+        "coverage": 0.3333
       },
       {
         "date": "2026-11-30",
-        "mae": 185.48,
-        "mape": 42.44,
-        "peak_error": 374.2,
-        "valley_error": 56.79,
+        "mae": 188.17,
+        "mape": 42.99,
+        "peak_error": 379.9,
+        "valley_error": 62.26,
         "status": "退化",
-        "rmae": 1.549,
-        "smape": 60.88,
-        "coverage": 0.125
+        "rmae": 1.572,
+        "smape": 61.7,
+        "coverage": 0.0
       },
       {
         "date": "2026-12-01",
@@ -285,80 +285,80 @@
       },
       {
         "date": "2026-12-05",
-        "mae": 71.72,
-        "mape": 14.13,
-        "peak_error": 159.77,
-        "valley_error": 0.6,
+        "mae": 72.95,
+        "mape": 14.28,
+        "peak_error": 157.37,
+        "valley_error": 2.7,
         "status": "退化",
-        "rmae": 0.494,
-        "smape": 15.89,
-        "coverage": 0.4583
+        "rmae": 0.503,
+        "smape": 16.03,
+        "coverage": 0.25
       },
       {
         "date": "2026-12-06",
-        "mae": 108.02,
-        "mape": 29.42,
-        "peak_error": 217.04,
-        "valley_error": 25.21,
+        "mae": 108.55,
+        "mape": 29.47,
+        "peak_error": 214.04,
+        "valley_error": 19.21,
         "status": "退化",
-        "rmae": 0.841,
-        "smape": 24.26,
-        "coverage": 0.5417
+        "rmae": 0.845,
+        "smape": 24.31,
+        "coverage": 0.25
       },
       {
         "date": "2026-12-07",
-        "mae": 182.48,
-        "mape": 26.96,
-        "peak_error": 535.47,
-        "valley_error": 5.25,
+        "mae": 179.85,
+        "mape": 26.54,
+        "peak_error": 530.07,
+        "valley_error": 8.95,
         "status": "退化",
-        "rmae": 1.138,
-        "smape": 32.98,
-        "coverage": 0.3333
+        "rmae": 1.121,
+        "smape": 32.46,
+        "coverage": 0.25
       },
       {
         "date": "2026-12-08",
-        "mae": 70.63,
-        "mape": 11.68,
-        "peak_error": 162.43,
-        "valley_error": 1.09,
-        "status": "退化",
-        "rmae": 0.74,
-        "smape": 12.93,
-        "coverage": 0.6667
+        "mae": 66.33,
+        "mape": 11.1,
+        "peak_error": 152.2,
+        "valley_error": 1.44,
+        "status": "注意",
+        "rmae": 0.695,
+        "smape": 12.21,
+        "coverage": 0.5
       },
       {
         "date": "2026-12-09",
-        "mae": 49.26,
-        "mape": 9.02,
-        "peak_error": 155.5,
+        "mae": 51.28,
+        "mape": 9.37,
+        "peak_error": 146.6,
         "valley_error": 0.73,
         "status": "正常",
-        "rmae": 0.669,
-        "smape": 8.43,
-        "coverage": 0.9167
+        "rmae": 0.697,
+        "smape": 8.78,
+        "coverage": 0.625
       },
       {
         "date": "2026-12-10",
-        "mae": 132.46,
-        "mape": 33.91,
-        "peak_error": 195.26,
-        "valley_error": 64.78,
+        "mae": 131.75,
+        "mape": 33.82,
+        "peak_error": 193.16,
+        "valley_error": 64.98,
         "status": "退化",
-        "rmae": 0.89,
-        "smape": 28.68,
-        "coverage": 0.0833
+        "rmae": 0.885,
+        "smape": 28.59,
+        "coverage": 0.0
       },
       {
         "date": "2026-12-11",
-        "mae": 19.92,
-        "mape": 5.03,
-        "peak_error": 49.78,
-        "valley_error": 0.72,
+        "mae": 20.59,
+        "mape": 5.21,
+        "peak_error": 53.54,
+        "valley_error": 0.32,
         "status": "正常",
-        "rmae": 1.27,
-        "smape": 5.24,
-        "coverage": 0.9167
+        "rmae": 1.313,
+        "smape": 5.43,
+        "coverage": 0.7917
       },
       {
         "date": "2026-12-12",
@@ -373,54 +373,54 @@
       },
       {
         "date": "2026-12-13",
-        "mae": 82.25,
-        "mape": 16.99,
-        "peak_error": 155.94,
-        "valley_error": 15.31,
+        "mae": 81.21,
+        "mape": 16.83,
+        "peak_error": 154.84,
+        "valley_error": 12.51,
         "status": "退化",
-        "rmae": 1.415,
-        "smape": 18.86,
-        "coverage": 0.0833
+        "rmae": 1.397,
+        "smape": 18.68,
+        "coverage": 0.125
       },
       {
         "date": "2026-12-14",
-        "mae": 70.2,
-        "mape": 18.06,
-        "peak_error": 144.91,
-        "valley_error": 38.94,
+        "mae": 70.87,
+        "mape": 18.2,
+        "peak_error": 160.51,
+        "valley_error": 37.34,
         "status": "退化",
-        "rmae": 0.348,
-        "smape": 16.35,
-        "coverage": 0.625
+        "rmae": 0.351,
+        "smape": 16.43,
+        "coverage": 0.25
       },
       {
         "date": "2026-12-15",
-        "mae": 52.76,
-        "mape": 12.66,
-        "peak_error": 182.24,
-        "valley_error": 1.41,
+        "mae": 52.75,
+        "mape": 12.85,
+        "peak_error": 180.84,
+        "valley_error": 1.8,
         "status": "正常",
         "rmae": 0.978,
-        "smape": 12.59,
-        "coverage": 0.7917
+        "smape": 12.64,
+        "coverage": 0.5417
       },
       {
         "date": "2026-12-16",
-        "mae": 100.31,
-        "mape": 20.31,
-        "peak_error": 225.86,
-        "valley_error": 3.64,
+        "mae": 103.07,
+        "mape": 20.87,
+        "peak_error": 227.26,
+        "valley_error": 4.44,
         "status": "退化",
-        "rmae": 1.124,
-        "smape": 23.5,
-        "coverage": 0.2917
+        "rmae": 1.155,
+        "smape": 24.19,
+        "coverage": 0.1667
       },
       {
         "date": "2026-12-17",
-        "mae": 47.39,
-        "mape": 9.13,
-        "peak_error": 131.56,
-        "valley_error": 0.47,
+        "mae": 46.6,
+        "mape": 8.96,
+        "peak_error": 139.46,
+        "valley_error": 0.8,
         "status": "正常",
         "rmae": 1.071,
         "smape": 9.6,
@@ -433,60 +433,60 @@
         "peak_error": 136.47,
         "valley_error": 4.93,
         "status": "正常",
-        "rmae": 1.202,
-        "smape": 7.13,
-        "coverage": 0.8333
+        "rmae": 1.203,
+        "smape": 7.12,
+        "coverage": 0.5833
       },
       {
         "date": "2026-12-19",
-        "mae": 51.9,
-        "mape": 8.46,
-        "peak_error": 251.94,
-        "valley_error": 0.16,
+        "mae": 50.36,
+        "mape": 8.17,
+        "peak_error": 249.94,
+        "valley_error": 4.44,
         "status": "正常",
-        "rmae": 0.365,
-        "smape": 8.96,
-        "coverage": 0.7083
+        "rmae": 0.354,
+        "smape": 8.63,
+        "coverage": 0.5417
       },
       {
         "date": "2026-12-20",
-        "mae": 123.24,
-        "mape": 63.18,
-        "peak_error": 368.25,
-        "valley_error": 3.11,
+        "mae": 125.85,
+        "mape": 64.2,
+        "peak_error": 376.15,
+        "valley_error": 3.38,
         "status": "退化",
-        "rmae": 1.138,
-        "smape": 33.81,
-        "coverage": 0.7083
+        "rmae": 1.162,
+        "smape": 34.21,
+        "coverage": 0.4167
       },
       {
         "date": "2026-12-21",
-        "mae": 78.83,
-        "mape": 17.38,
-        "peak_error": 228.51,
-        "valley_error": 6.31,
+        "mae": 80.24,
+        "mape": 17.93,
+        "peak_error": 234.11,
+        "valley_error": 1.71,
         "status": "退化",
-        "rmae": 0.639,
-        "smape": 19.2,
-        "coverage": 0.5
+        "rmae": 0.651,
+        "smape": 19.79,
+        "coverage": 0.2917
       },
       {
         "date": "2026-12-22",
-        "mae": 125.04,
-        "mape": 22.18,
-        "peak_error": 228.96,
-        "valley_error": 16.55,
+        "mae": 123.57,
+        "mape": 22.0,
+        "peak_error": 220.46,
+        "valley_error": 15.45,
         "status": "退化",
-        "rmae": 1.022,
-        "smape": 25.56,
+        "rmae": 1.01,
+        "smape": 25.38,
         "coverage": 0.0833
       },
       {
         "date": "2026-12-23",
-        "mae": 87.66,
-        "mape": 12.59,
-        "peak_error": 258.71,
-        "valley_error": 9.2,
+        "mae": 81.99,
+        "mape": 11.77,
+        "peak_error": 263.74,
+        "valley_error": 0.56,
         "status": "退化",
         "rmae": 1.445,
         "smape": 13.73,
@@ -533,7 +533,7 @@
       "best_day": "2026-12-12",
       "best_mae": 19.78,
       "worst_day": "2026-11-30",
-      "worst_mae": 185.48,
+      "worst_mae": 188.17,
       "model_status": "退化"
     }
   },
@@ -623,33 +623,63 @@
       ]
     },
     {
-      "date": "2026-12-22",
-      "avg": 461.7,
+      "date": "2026-12-23",
+      "avg": 551.6,
       "prices": [
-        544.4,
-        441.6,
-        386.3,
-        355.5,
-        341.2,
-        335.5,
-        384.8,
-        415.2,
-        490.7,
-        578.6,
-        398.4,
-        317.7,
-        266.4,
-        229.6,
-        228.2,
-        302.9,
-        456.8,
-        635.8,
-        729.2,
-        758.1,
-        697.4,
-        648.4,
-        618.9,
-        519.7
+        546.6,
+        566.4,
+        506.3,
+        460.6,
+        441.9,
+        447.2,
+        455.3,
+        484.6,
+        601.4,
+        618.5,
+        492.9,
+        446.5,
+        385.6,
+        413.2,
+        414.5,
+        441.8,
+        501.2,
+        656.4,
+        720.0,
+        822.1,
+        780.2,
+        771.5,
+        697.8,
+        566.1
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "avg": 579.0,
+      "prices": [
+        537.7,
+        568.2,
+        517.9,
+        454.9,
+        432.7,
+        422.3,
+        434.9,
+        487.6,
+        681.5,
+        703.4,
+        599.4,
+        510.0,
+        438.8,
+        452.1,
+        446.2,
+        466.4,
+        563.1,
+        706.9,
+        790.4,
+        819.6,
+        775.3,
+        776.2,
+        732.3,
+        579.2
       ]
     },
     {
@@ -744,32 +774,62 @@
     },
     {
       "date": "2026-12-26",
-      "avg": 463.5,
+      "avg": 462.9,
       "prices": [
-        464.6,
-        480.3,
-        419.7,
-        379.8,
-        349.7,
-        345.1,
-        375.0,
-        406.3,
-        497.6,
-        560.5,
-        428.9,
-        439.0,
-        391.6,
-        405.7,
+        465.3,
+        481.3,
+        424.7,
+        381.5,
+        350.6,
+        345.2,
+        374.2,
+        410.8,
+        501.5,
+        562.2,
+        423.7,
+        435.5,
+        388.5,
+        406.8,
         382.1,
-        396.1,
-        469.0,
-        548.4,
-        613.4,
-        659.0,
-        559.1,
-        552.1,
-        572.6,
-        428.6
+        393.2,
+        466.0,
+        545.9,
+        608.4,
+        656.1,
+        558.8,
+        556.1,
+        567.5,
+        424.9
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "avg": 418.8,
+      "prices": [
+        476.8,
+        426.9,
+        391.0,
+        346.2,
+        332.4,
+        330.1,
+        334.4,
+        387.4,
+        429.6,
+        413.2,
+        319.0,
+        230.1,
+        180.4,
+        205.2,
+        295.5,
+        353.2,
+        462.9,
+        555.7,
+        647.3,
+        690.1,
+        640.6,
+        622.4,
+        538.8,
+        442.9
       ]
     },
     {
@@ -941,139 +1001,275 @@
       }
     },
     {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "hours": [
         {
           "hour": 0,
-          "pred": 477.3,
-          "actual": 471.0
+          "pred": 513.9,
+          "actual": 639.4
         },
         {
           "hour": 1,
-          "pred": 399.3,
-          "actual": 438.7
+          "pred": 437.1,
+          "actual": 601.6
         },
         {
           "hour": 2,
-          "pred": 354.1,
-          "actual": 405.4
+          "pred": 382.2,
+          "actual": 500.7
         },
         {
           "hour": 3,
-          "pred": 334.8,
-          "actual": 381.9
+          "pred": 351.7,
+          "actual": 464.4
         },
         {
           "hour": 4,
-          "pred": 333.3,
-          "actual": 373.3
+          "pred": 335.9,
+          "actual": 458.5
         },
         {
           "hour": 5,
-          "pred": 327.1,
-          "actual": 374.2
+          "pred": 331.6,
+          "actual": 437.5
         },
         {
           "hour": 6,
-          "pred": 332.1,
-          "actual": 406.2
+          "pred": 373.9,
+          "actual": 465.6
         },
         {
           "hour": 7,
-          "pred": 391.6,
-          "actual": 444.5
+          "pred": 419.4,
+          "actual": 582.2
         },
         {
           "hour": 8,
-          "pred": 432.2,
-          "actual": 620.2
+          "pred": 496.8,
+          "actual": 686.5
         },
         {
           "hour": 9,
-          "pred": 385.7,
-          "actual": 443.5
+          "pred": 591.8,
+          "actual": 615.7
         },
         {
           "hour": 10,
-          "pred": 222.2,
-          "actual": 361.6
+          "pred": 406.4,
+          "actual": 475.2
         },
         {
           "hour": 11,
-          "pred": 200.7,
-          "actual": 301.9
+          "pred": 325.6,
+          "actual": 405.6
         },
         {
           "hour": 12,
-          "pred": 130.2,
-          "actual": 114.4
+          "pred": 255.2,
+          "actual": 388.1
         },
         {
           "hour": 13,
-          "pred": 166.4,
-          "actual": 128.1
+          "pred": 218.9,
+          "actual": 395.9
         },
         {
           "hour": 14,
-          "pred": 190.8,
-          "actual": 163.5
+          "pred": 239.3,
+          "actual": 401.2
         },
         {
           "hour": 15,
-          "pred": 266.0,
-          "actual": 348.4
+          "pred": 324.8,
+          "actual": 412.5
         },
         {
           "hour": 16,
-          "pred": 373.7,
-          "actual": 599.4
+          "pred": 457.4,
+          "actual": 593.9
         },
         {
           "hour": 17,
-          "pred": 519.2,
-          "actual": 747.7
+          "pred": 652.1,
+          "actual": 727.2
         },
         {
           "hour": 18,
-          "pred": 627.7,
-          "actual": 765.6
+          "pred": 737.7,
+          "actual": 958.2
         },
         {
           "hour": 19,
-          "pred": 676.7,
-          "actual": 780.3
+          "pred": 762.3,
+          "actual": 951.8
         },
         {
           "hour": 20,
-          "pred": 623.2,
-          "actual": 695.5
+          "pred": 704.5,
+          "actual": 916.8
         },
         {
           "hour": 21,
-          "pred": 623.8,
-          "actual": 665.7
+          "pred": 652.4,
+          "actual": 770.4
         },
         {
           "hour": 22,
-          "pred": 598.0,
-          "actual": 645.0
+          "pred": 624.8,
+          "actual": 697.0
         },
         {
           "hour": 23,
-          "pred": 461.1,
-          "actual": 487.7
+          "pred": 518.6,
+          "actual": 503.1
         }
       ],
       "metrics": {
-        "mae": 78.8,
-        "mape": 17.4,
-        "mxh": 17,
-        "mxd": 228.5,
-        "pred_avg": 393.6,
-        "act_avg": 465.2,
-        "bias": -71.6,
+        "mae": 123.6,
+        "mape": 22.0,
+        "mxh": 18,
+        "mxd": 220.5,
+        "pred_avg": 463.1,
+        "act_avg": 585.4,
+        "bias": -122.3,
+        "grade": "偏差大",
+        "direction": "整体低估 122.3"
+      }
+    },
+    {
+      "date": "2026-12-23",
+      "hours": [
+        {
+          "hour": 0,
+          "pred": 546.6,
+          "actual": 647.4
+        },
+        {
+          "hour": 1,
+          "pred": 566.4,
+          "actual": 588.8
+        },
+        {
+          "hour": 2,
+          "pred": 506.3,
+          "actual": 496.4
+        },
+        {
+          "hour": 3,
+          "pred": 460.6,
+          "actual": 462.1
+        },
+        {
+          "hour": 4,
+          "pred": 441.9,
+          "actual": 442.5
+        },
+        {
+          "hour": 5,
+          "pred": 447.2,
+          "actual": 421.3
+        },
+        {
+          "hour": 6,
+          "pred": 455.3,
+          "actual": 462.4
+        },
+        {
+          "hour": 7,
+          "pred": 484.6,
+          "actual": 656.6
+        },
+        {
+          "hour": 8,
+          "pred": 601.4,
+          "actual": 865.1
+        },
+        {
+          "hour": 9,
+          "pred": 618.5,
+          "actual": 831.1
+        },
+        {
+          "hour": 10,
+          "pred": 492.9,
+          "actual": 604.9
+        },
+        {
+          "hour": 11,
+          "pred": 446.5,
+          "actual": 469.3
+        },
+        {
+          "hour": 12,
+          "pred": 385.6,
+          "actual": 437.0
+        },
+        {
+          "hour": 13,
+          "pred": 413.2,
+          "actual": 446.6
+        },
+        {
+          "hour": 14,
+          "pred": 414.5,
+          "actual": 436.2
+        },
+        {
+          "hour": 15,
+          "pred": 441.8,
+          "actual": 465.0
+        },
+        {
+          "hour": 16,
+          "pred": 501.2,
+          "actual": 660.5
+        },
+        {
+          "hour": 17,
+          "pred": 656.4,
+          "actual": 886.2
+        },
+        {
+          "hour": 18,
+          "pred": 720.0,
+          "actual": 901.1
+        },
+        {
+          "hour": 19,
+          "pred": 822.1,
+          "actual": 862.1
+        },
+        {
+          "hour": 20,
+          "pred": 780.2,
+          "actual": 870.1
+        },
+        {
+          "hour": 21,
+          "pred": 771.5,
+          "actual": 842.9
+        },
+        {
+          "hour": 22,
+          "pred": 697.8,
+          "actual": 706.1
+        },
+        {
+          "hour": 23,
+          "pred": 566.1,
+          "actual": 459.0
+        }
+      ],
+      "metrics": {
+        "mae": 82.0,
+        "mape": 11.8,
+        "mxh": 8,
+        "mxd": 263.7,
+        "pred_avg": 551.6,
+        "act_avg": 621.7,
+        "bias": -70.1,
         "grade": "一般",
-        "direction": "整体低估 71.6"
+        "direction": "整体低估 70.1"
       }
     },
     {
@@ -1489,135 +1685,271 @@
       "hours": [
         {
           "hour": 0,
-          "pred": 467.5,
+          "pred": 476.7,
           "actual": 552.1
         },
         {
           "hour": 1,
-          "pred": 577.9,
+          "pred": 572.3,
           "actual": 475.1
         },
         {
           "hour": 2,
-          "pred": 453.0,
+          "pred": 452.7,
           "actual": 426.2
         },
         {
           "hour": 3,
-          "pred": 413.1,
+          "pred": 415.9,
           "actual": 410.6
         },
         {
           "hour": 4,
-          "pred": 384.9,
+          "pred": 386.0,
           "actual": 394.6
         },
         {
           "hour": 5,
-          "pred": 377.5,
+          "pred": 379.7,
           "actual": 389.4
         },
         {
           "hour": 6,
-          "pred": 413.2,
+          "pred": 419.6,
           "actual": 407.8
         },
         {
           "hour": 7,
-          "pred": 467.0,
+          "pred": 463.7,
           "actual": 449.0
         },
         {
           "hour": 8,
-          "pred": 564.9,
+          "pred": 561.9,
           "actual": 575.1
         },
         {
           "hour": 9,
-          "pred": 663.0,
+          "pred": 660.6,
           "actual": 465.6
         },
         {
           "hour": 10,
-          "pred": 620.7,
+          "pred": 610.8,
           "actual": 465.4
         },
         {
           "hour": 11,
-          "pred": 471.2,
+          "pred": 468.2,
           "actual": 420.5
         },
         {
           "hour": 12,
-          "pred": 396.3,
+          "pred": 388.0,
           "actual": 388.0
         },
         {
           "hour": 13,
-          "pred": 417.8,
+          "pred": 414.3,
           "actual": 376.7
         },
         {
           "hour": 14,
-          "pred": 409.5,
+          "pred": 409.8,
           "actual": 342.9
         },
         {
           "hour": 15,
-          "pred": 438.6,
+          "pred": 433.7,
           "actual": 405.6
         },
         {
           "hour": 16,
-          "pred": 531.9,
+          "pred": 525.9,
           "actual": 508.4
         },
         {
           "hour": 17,
-          "pred": 634.6,
+          "pred": 632.1,
           "actual": 596.6
         },
         {
           "hour": 18,
-          "pred": 724.1,
+          "pred": 721.3,
           "actual": 655.7
         },
         {
           "hour": 19,
-          "pred": 813.0,
+          "pred": 812.4,
           "actual": 590.5
         },
         {
           "hour": 20,
-          "pred": 752.9,
+          "pred": 749.0,
           "actual": 586.9
         },
         {
           "hour": 21,
-          "pred": 741.0,
+          "pred": 733.3,
           "actual": 630.8
         },
         {
           "hour": 22,
-          "pred": 714.9,
+          "pred": 712.0,
           "actual": 493.4
         },
         {
           "hour": 23,
-          "pred": 447.6,
+          "pred": 439.7,
           "actual": 403.2
         }
       ],
       "metrics": {
-        "mae": 71.6,
-        "mape": 14.4,
+        "mae": 68.5,
+        "mape": 13.7,
         "mxh": 19,
-        "mxd": 222.5,
-        "pred_avg": 537.3,
+        "mxd": 221.9,
+        "pred_avg": 535.0,
         "act_avg": 475.4,
-        "bias": 61.9,
+        "bias": 59.6,
         "grade": "一般",
-        "direction": "整体高估 61.9"
+        "direction": "整体高估 59.6"
+      }
+    },
+    {
+      "date": "2026-12-26",
+      "hours": [
+        {
+          "hour": 0,
+          "pred": 465.3,
+          "actual": 474.3
+        },
+        {
+          "hour": 1,
+          "pred": 481.3,
+          "actual": 455.7
+        },
+        {
+          "hour": 2,
+          "pred": 424.7,
+          "actual": 409.9
+        },
+        {
+          "hour": 3,
+          "pred": 381.5,
+          "actual": 392.5
+        },
+        {
+          "hour": 4,
+          "pred": 350.6,
+          "actual": 375.6
+        },
+        {
+          "hour": 5,
+          "pred": 345.2,
+          "actual": 370.7
+        },
+        {
+          "hour": 6,
+          "pred": 374.2,
+          "actual": 375.9
+        },
+        {
+          "hour": 7,
+          "pred": 410.8,
+          "actual": 405.2
+        },
+        {
+          "hour": 8,
+          "pred": 501.5,
+          "actual": 435.4
+        },
+        {
+          "hour": 9,
+          "pred": 562.2,
+          "actual": 422.1
+        },
+        {
+          "hour": 10,
+          "pred": 423.7,
+          "actual": 304.6
+        },
+        {
+          "hour": 11,
+          "pred": 435.5,
+          "actual": 235.3
+        },
+        {
+          "hour": 12,
+          "pred": 388.5,
+          "actual": 164.7
+        },
+        {
+          "hour": 13,
+          "pred": 406.8,
+          "actual": 280.7
+        },
+        {
+          "hour": 14,
+          "pred": 382.1,
+          "actual": 318.7
+        },
+        {
+          "hour": 15,
+          "pred": 393.2,
+          "actual": 383.9
+        },
+        {
+          "hour": 16,
+          "pred": 466.0,
+          "actual": 459.0
+        },
+        {
+          "hour": 17,
+          "pred": 545.9,
+          "actual": 623.4
+        },
+        {
+          "hour": 18,
+          "pred": 608.4,
+          "actual": 682.5
+        },
+        {
+          "hour": 19,
+          "pred": 656.1,
+          "actual": 645.6
+        },
+        {
+          "hour": 20,
+          "pred": 558.8,
+          "actual": 631.6
+        },
+        {
+          "hour": 21,
+          "pred": 556.1,
+          "actual": 598.9
+        },
+        {
+          "hour": 22,
+          "pred": 567.5,
+          "actual": 512.0
+        },
+        {
+          "hour": 23,
+          "pred": 424.9,
+          "actual": 415.9
+        }
+      ],
+      "metrics": {
+        "mae": 59.0,
+        "mape": 19.3,
+        "mxh": 12,
+        "mxd": 223.8,
+        "pred_avg": 462.9,
+        "act_avg": 432.3,
+        "bias": 30.6,
+        "grade": "良",
+        "direction": "整体高估 30.6"
       }
     },
     {
