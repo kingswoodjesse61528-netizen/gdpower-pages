@@ -579,7 +579,7 @@
       },
       {
         "name": "load_roll24_mean",
-        "weight": 0.0256
+        "weight": 0.0258
       },
       {
         "name": "price_roll24_mean",
